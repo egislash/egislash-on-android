@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.scer.pdf_renderer",
+    "module": "pdfx_release",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-59aa584fdf100e6c78c785d8a5b565d1de4b48ab"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pdfx_release-1.0.1.aar",
+          "url": "pdfx_release-1.0.1.aar",
+          "size": 74822,
+          "sha512": "6ad90476e32c440882242f307aef7ae93262ac708be50d7662b26910e8a306c5704751713658f14e5394241c14deb07dcc659bece41a82b029a8836f0f72bcea",
+          "sha256": "d88b7e3916f4f1c5a28ecfb1d96a8a7b52a5f77afa505f8bfceab1d81643ea75",
+          "sha1": "74ca292a5affb785e2742aab888f0b55939f5419",
+          "md5": "ff0e4573bed1a6b510c4de41ec034b17"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-59aa584fdf100e6c78c785d8a5b565d1de4b48ab"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "1.9.23"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.8.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pdfx_release-1.0.1.aar",
+          "url": "pdfx_release-1.0.1.aar",
+          "size": 74822,
+          "sha512": "6ad90476e32c440882242f307aef7ae93262ac708be50d7662b26910e8a306c5704751713658f14e5394241c14deb07dcc659bece41a82b029a8836f0f72bcea",
+          "sha256": "d88b7e3916f4f1c5a28ecfb1d96a8a7b52a5f77afa505f8bfceab1d81643ea75",
+          "sha1": "74ca292a5affb785e2742aab888f0b55939f5419",
+          "md5": "ff0e4573bed1a6b510c4de41ec034b17"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "pdfx_release-1.0.1-sources.jar",
+          "url": "pdfx_release-1.0.1-sources.jar",
+          "size": 15179,
+          "sha512": "6487485729784224cf8a78bdad7dba63fb28b6f7c4079053220776705d9cb1b330c491dd63f3f77d7e1959e2b188705c11729ffa16e5528e02106761ba9505e0",
+          "sha256": "7b90ba6b1487d088b848acf32d8c5b53b92523f8bfe9d14c55c025a0933a78f6",
+          "sha1": "7101336231e08d36ab1c9276ab658de68dbce49a",
+          "md5": "11ebb443bc0d2d0fb2b94b17c99ffc59"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "pdfx_release-1.0.1-javadoc.jar",
+          "url": "pdfx_release-1.0.1-javadoc.jar",
+          "size": 436666,
+          "sha512": "63106da9c28a00060ed7c6f7399f984d5639b77a9bff1ea94c205a7c4521c4aa894f34c6678ffdda4e310ffeb887d502e7d78c1f430d9e48cbf2c9d414ceb60e",
+          "sha256": "4afc43357e839e79151120fb435fd4d034cda9c243d905ed470d493305cd91a3",
+          "sha1": "4a70717976cdd32415fdc8ec33138950fba5f19a",
+          "md5": "f8cfecb44fda8ec3fa1f146f4c2d48ce"
+        }
+      ]
+    }
+  ]
+}

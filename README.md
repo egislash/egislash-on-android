@@ -1,6 +1,6 @@
 # Egislash ON SDK para Android
 
-Repositorio Maven del SDK del participante de Egislash ON (versión 1.0.0). Es el mismo SDK que
+Repositorio Maven del SDK del participante de Egislash ON (versión 1.0.1). Es el mismo SDK que
 corre en web e iOS: se ve y se mueve igual, y la marca, los colores y los textos salen de la consola.
 
 Este repositorio trae todo lo que la app necesita, incluido el motor de Flutter de la versión exacta:
@@ -34,7 +34,7 @@ Y en el `build.gradle.kts` del módulo de la app (`minSdk` 24 o más):
 
 ```kotlin
 dependencies {
-    implementation("com.egislash:egislash-on-sdk:1.0.0")
+    implementation("com.egislash:egislash-on-sdk:1.0.1")
 }
 ```
 
@@ -109,7 +109,7 @@ La pública está en este repositorio (`egislash-on-sdk.asc`):
 
 ```bash
 gpg --import egislash-on-sdk.asc
-gpg --verify egislash-on-sdk-1.0.0.aar.asc egislash-on-sdk-1.0.0.aar
+gpg --verify egislash-on-sdk-1.0.1.aar.asc egislash-on-sdk-1.0.1.aar
 ```
 
 ## Licencia
