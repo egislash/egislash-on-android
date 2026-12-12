@@ -1,0 +1,165 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.flutter.plugins.camerax",
+    "module": "camera_android_camerax_release",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-59aa584fdf100e6c78c785d8a5b565d1de4b48ab"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "camera_android_camerax_release-1.0.0.aar",
+          "url": "camera_android_camerax_release-1.0.0.aar",
+          "size": 543923,
+          "sha512": "317be81049f449c74835e4761490e68a22c5ba87569aeb0fabfd6eaeb7233fc2dc1ff134a33722325e96dc29350d08102a17a116a8ceaedcb37c970cc4117a5c",
+          "sha256": "fbd778ce2a67a0da6c3c7becedf0b105aa9b94f371ab0169b0ce19db68400ca6",
+          "sha1": "8ffa0f2862ae916d01c441fb46a560a0f1253ac6",
+          "md5": "6ce28b13272ac691ebdbd87d4dd1c319"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-59aa584fdf100e6c78c785d8a5b565d1de4b48ab"
+          }
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-core",
+          "version": {
+            "requires": "1.5.3"
+          }
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-camera2",
+          "version": {
+            "requires": "1.5.3"
+          }
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-lifecycle",
+          "version": {
+            "requires": "1.5.3"
+          }
+        },
+        {
+          "group": "androidx.camera",
+          "module": "camera-video",
+          "version": {
+            "requires": "1.5.3"
+          }
+        },
+        {
+          "group": "com.google.guava",
+          "module": "guava",
+          "version": {
+            "requires": "33.5.0-android"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "camera_android_camerax_release-1.0.0.aar",
+          "url": "camera_android_camerax_release-1.0.0.aar",
+          "size": 543923,
+          "sha512": "317be81049f449c74835e4761490e68a22c5ba87569aeb0fabfd6eaeb7233fc2dc1ff134a33722325e96dc29350d08102a17a116a8ceaedcb37c970cc4117a5c",
+          "sha256": "fbd778ce2a67a0da6c3c7becedf0b105aa9b94f371ab0169b0ce19db68400ca6",
+          "sha1": "8ffa0f2862ae916d01c441fb46a560a0f1253ac6",
+          "md5": "6ce28b13272ac691ebdbd87d4dd1c319"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "camera_android_camerax_release-1.0.0-sources.jar",
+          "url": "camera_android_camerax_release-1.0.0-sources.jar",
+          "size": 92872,
+          "sha512": "691f9707b3dacc78146f95f2450db1648c9318f42275c6612c2b49e21b931c626dc71131af7499387e048354cfd170d94ca486e9f30135f745f330010390c3cb",
+          "sha256": "7dd8e996daf486d40065ea29e1e37b9382917ba3c44394d51a5cd7d782a70439",
+          "sha1": "58ed9b15cd16c48700b39009dab4bd6d9b36e18e",
+          "md5": "d11a946c3d48550ca64c2fae1863916e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "camera_android_camerax_release-1.0.0-javadoc.jar",
+          "url": "camera_android_camerax_release-1.0.0-javadoc.jar",
+          "size": 1116430,
+          "sha512": "056938fa169b0999be1a1401669558a793954a2d1d482af4723e13f8d4ab039d954bc7ba6d119b2cf5886b827390df70f541b694b2870d64f4caf70d0925ac91",
+          "sha256": "9d0e5e4b6bcf8d53ebbdbea6320ac164973ea0d482a1478b982427e08fc85417",
+          "sha1": "6e3aff9ab4a607d0641cea7034abd793a048303c",
+          "md5": "de8b0782dcaa9bbde46d613836143ceb"
+        }
+      ]
+    }
+  ]
+}

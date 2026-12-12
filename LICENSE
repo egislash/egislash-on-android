@@ -1,0 +1,35 @@
+Egislash ON SDK — Licencia de uso
+
+Copyright (c) 2026 Egislash. Todos los derechos reservados.
+
+Este software (el «SDK»), incluidos sus binarios, código fuente, documentación y
+ejemplos, es propiedad de Egislash y se distribuye únicamente para integrarse con
+los servicios de Egislash ON.
+
+1. Uso permitido. Puede usar el SDK solo quien tenga un contrato vigente con
+   Egislash para los servicios de Egislash ON, y solo para integrar esos servicios
+   en sus propias aplicaciones, durante la vigencia de ese contrato.
+
+2. Restricciones. Salvo lo que permita la ley aplicable o el contrato, no está
+   permitido: (a) copiar, modificar, traducir o crear obras derivadas del SDK más
+   allá de lo necesario para integrarlo; (b) descompilar, desensamblar o aplicar
+   ingeniería inversa; (c) sublicenciar, vender, rentar o redistribuir el SDK por
+   separado de la aplicación que lo integra; (d) usarlo para conectarse a
+   servicios distintos de Egislash ON o para eludir sus controles de seguridad.
+
+3. Terminación. Esta licencia termina automáticamente al terminar el contrato o
+   al incumplir estos términos. Al terminar, se debe dejar de distribuir el SDK
+   en versiones nuevas de la aplicación.
+
+4. Sin garantías. Salvo lo pactado en el contrato, el SDK se entrega «tal cual»,
+   sin garantías de ningún tipo, expresas o implícitas.
+
+5. Limitación de responsabilidad. En la máxima medida permitida por la ley,
+   Egislash no será responsable por daños indirectos, incidentales o
+   consecuenciales derivados del uso del SDK. La responsabilidad total se rige
+   por lo pactado en el contrato.
+
+6. Componentes de terceros. El SDK incluye componentes de código abierto que se
+   rigen por sus propias licencias, listadas en THIRD-PARTY-NOTICES.
+
+Contacto: sdk@egislash.com
