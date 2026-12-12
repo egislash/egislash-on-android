@@ -1,0 +1,284 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.egislash.on.sdk.modulo",
+    "module": "flutter_release",
+    "version": "1.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-59aa584fdf100e6c78c785d8a5b565d1de4b48ab"
+          }
+        },
+        {
+          "group": "io.flutter",
+          "module": "armeabi_v7a_release",
+          "version": {
+            "requires": "1.0.0-59aa584fdf100e6c78c785d8a5b565d1de4b48ab"
+          }
+        },
+        {
+          "group": "io.flutter",
+          "module": "arm64_v8a_release",
+          "version": {
+            "requires": "1.0.0-59aa584fdf100e6c78c785d8a5b565d1de4b48ab"
+          }
+        },
+        {
+          "group": "io.flutter",
+          "module": "x86_64_release",
+          "version": {
+            "requires": "1.0.0-59aa584fdf100e6c78c785d8a5b565d1de4b48ab"
+          }
+        },
+        {
+          "group": "io.flutter.plugins.camerax",
+          "module": "camera_android_camerax_release",
+          "version": {
+            "requires": "1.0.2"
+          }
+        },
+        {
+          "group": "com.egislash.on.dispositivo",
+          "module": "egislash_on_dispositivo_release",
+          "version": {
+            "requires": "1.0.2"
+          }
+        },
+        {
+          "group": "io.flutter.plugins.flutter_plugin_android_lifecycle",
+          "module": "flutter_plugin_android_lifecycle_release",
+          "version": {
+            "requires": "1.0.2"
+          }
+        },
+        {
+          "group": "com.baseflow.geolocator",
+          "module": "geolocator_android_release",
+          "version": {
+            "requires": "1.0.2"
+          }
+        },
+        {
+          "group": "com.github.dart_lang.jni",
+          "module": "jni_release",
+          "version": {
+            "requires": "1.0.2"
+          }
+        },
+        {
+          "group": "com.github.dart_lang.jni_flutter",
+          "module": "jni_flutter_release",
+          "version": {
+            "requires": "1.0.2"
+          }
+        },
+        {
+          "group": "io.scer.pdf_renderer",
+          "module": "pdfx_release",
+          "version": {
+            "requires": "1.0.2"
+          }
+        },
+        {
+          "group": "io.flutter.plugins.urllauncher",
+          "module": "url_launcher_android_release",
+          "version": {
+            "requires": "1.0.2"
+          }
+        },
+        {
+          "group": "io.flutter.plugins.webviewflutter",
+          "module": "webview_flutter_android_release",
+          "version": {
+            "requires": "1.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_release-1.0.2.aar",
+          "url": "flutter_release-1.0.2.aar",
+          "size": 9226470,
+          "sha512": "6d9af5d4acac1dc83e8d4af28672ddbf20fd4290b1ddd3f6596e2a72ae5b49a2b84eba67ee2969baec36f164d7e9242acbd2148a99924d297918267ead63515d",
+          "sha256": "fef050b25db108760fa2d46044b53a87a7e3a12cf833c19ddca5f8ca634bc9af",
+          "sha1": "a3a9beb1e1bc9ccc360a60ca8eefe90e82bdc87f",
+          "md5": "14b5ab0f08c22cc246d141de93dfea88"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-59aa584fdf100e6c78c785d8a5b565d1de4b48ab"
+          }
+        },
+        {
+          "group": "io.flutter",
+          "module": "armeabi_v7a_release",
+          "version": {
+            "requires": "1.0.0-59aa584fdf100e6c78c785d8a5b565d1de4b48ab"
+          }
+        },
+        {
+          "group": "io.flutter",
+          "module": "arm64_v8a_release",
+          "version": {
+            "requires": "1.0.0-59aa584fdf100e6c78c785d8a5b565d1de4b48ab"
+          }
+        },
+        {
+          "group": "io.flutter",
+          "module": "x86_64_release",
+          "version": {
+            "requires": "1.0.0-59aa584fdf100e6c78c785d8a5b565d1de4b48ab"
+          }
+        },
+        {
+          "group": "io.flutter.plugins.camerax",
+          "module": "camera_android_camerax_release",
+          "version": {
+            "requires": "1.0.2"
+          }
+        },
+        {
+          "group": "com.egislash.on.dispositivo",
+          "module": "egislash_on_dispositivo_release",
+          "version": {
+            "requires": "1.0.2"
+          }
+        },
+        {
+          "group": "io.flutter.plugins.flutter_plugin_android_lifecycle",
+          "module": "flutter_plugin_android_lifecycle_release",
+          "version": {
+            "requires": "1.0.2"
+          }
+        },
+        {
+          "group": "com.baseflow.geolocator",
+          "module": "geolocator_android_release",
+          "version": {
+            "requires": "1.0.2"
+          }
+        },
+        {
+          "group": "com.github.dart_lang.jni",
+          "module": "jni_release",
+          "version": {
+            "requires": "1.0.2"
+          }
+        },
+        {
+          "group": "com.github.dart_lang.jni_flutter",
+          "module": "jni_flutter_release",
+          "version": {
+            "requires": "1.0.2"
+          }
+        },
+        {
+          "group": "io.scer.pdf_renderer",
+          "module": "pdfx_release",
+          "version": {
+            "requires": "1.0.2"
+          }
+        },
+        {
+          "group": "io.flutter.plugins.urllauncher",
+          "module": "url_launcher_android_release",
+          "version": {
+            "requires": "1.0.2"
+          }
+        },
+        {
+          "group": "io.flutter.plugins.webviewflutter",
+          "module": "webview_flutter_android_release",
+          "version": {
+            "requires": "1.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_release-1.0.2.aar",
+          "url": "flutter_release-1.0.2.aar",
+          "size": 9226470,
+          "sha512": "6d9af5d4acac1dc83e8d4af28672ddbf20fd4290b1ddd3f6596e2a72ae5b49a2b84eba67ee2969baec36f164d7e9242acbd2148a99924d297918267ead63515d",
+          "sha256": "fef050b25db108760fa2d46044b53a87a7e3a12cf833c19ddca5f8ca634bc9af",
+          "sha1": "a3a9beb1e1bc9ccc360a60ca8eefe90e82bdc87f",
+          "md5": "14b5ab0f08c22cc246d141de93dfea88"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flutter_release-1.0.2-sources.jar",
+          "url": "flutter_release-1.0.2-sources.jar",
+          "size": 1340,
+          "sha512": "700a53a564e03770f6caadf77847d7a31a643cdf723b7af0d609039bd4b323d9b9655dcbd39151eaa4c3c3f464fcc5ef757486a4370db40e8f7c5140a8e134c6",
+          "sha256": "d7a32aba184f75b127dbabf29efb1bd522679c273102feeab3a9d7ce82e31b46",
+          "sha1": "b1680137fe4d174c641c422d509624a0f8f31f04",
+          "md5": "990a0c25965a9fe32d77f245c441dd81"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flutter_release-1.0.2-javadoc.jar",
+          "url": "flutter_release-1.0.2-javadoc.jar",
+          "size": 261619,
+          "sha512": "d9eb0416efea18e2dcae493c5ffc717c48db2f8326dc7eb8117d2145c006d886c36993f0e8e86c69aaaa42197b67ef1fc6c6e74cb5cc11a7621215f45fb71dd4",
+          "sha256": "8cfa543213580e8885e708b14a698092c54ba54bd836dd9ea585997081b91dd9",
+          "sha1": "812d6d234693c8549c8211e89ad2952ae775718a",
+          "md5": "aefb5bf9a5a88cca5a4df24e0326dab5"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.dart_lang.jni",
+    "module": "jni_release",
+    "version": "1.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-59aa584fdf100e6c78c785d8a5b565d1de4b48ab"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jni_release-1.0.2.aar",
+          "url": "jni_release-1.0.2.aar",
+          "size": 115057,
+          "sha512": "3f82b351552f371d4419e0c8f9df742363a4149167a9945e9f3c492602db20d63e5e68e06ad5679c92246f152a697649bd357e7c6d341c29fd5c06860849b4f4",
+          "sha256": "16fe750e54233c3ae317c11b27e47a46566937a15de9130989711271b8cf723e",
+          "sha1": "08ccc4b02caf9aaaa8c183d010e1ece06d99beca",
+          "md5": "0f769bef427ca625544262bcc85af64a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-59aa584fdf100e6c78c785d8a5b565d1de4b48ab"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jni_release-1.0.2.aar",
+          "url": "jni_release-1.0.2.aar",
+          "size": 115057,
+          "sha512": "3f82b351552f371d4419e0c8f9df742363a4149167a9945e9f3c492602db20d63e5e68e06ad5679c92246f152a697649bd357e7c6d341c29fd5c06860849b4f4",
+          "sha256": "16fe750e54233c3ae317c11b27e47a46566937a15de9130989711271b8cf723e",
+          "sha1": "08ccc4b02caf9aaaa8c183d010e1ece06d99beca",
+          "md5": "0f769bef427ca625544262bcc85af64a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "jni_release-1.0.2-sources.jar",
+          "url": "jni_release-1.0.2-sources.jar",
+          "size": 5459,
+          "sha512": "61c8d0b11708383673e2d967abe5948df4f9f1c20f77852bfc8e4da61a83bb5c2e7561a02692dc183a64b4f842555d66ebd142d02b6295313fcda91f9e8e0c15",
+          "sha256": "0762cdfe1e25701b53f0e55fde69135e74f25328f4b1c60e4778701833bfab6e",
+          "sha1": "09a60f323f1b590e7921cd33327514fe4d916cb1",
+          "md5": "3cf8aa129d418b4388b02cea9ff9819b"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "jni_release-1.0.2-javadoc.jar",
+          "url": "jni_release-1.0.2-javadoc.jar",
+          "size": 283170,
+          "sha512": "a68e28ba50ffd8ae701645b5ae8382ca0d46572793915f63765a9c066da507fe86fe08c68526c8c3bd7d354aeb4f86bce0e5ce9bd57834917be8ab723f0833f3",
+          "sha256": "3f94e7f41a3e9753d5652030eeab9477a44f8605f8a29b0fc6e5d74f647140a1",
+          "sha1": "d14219784a59294a9e4baa3389131f7422c9763e",
+          "md5": "758293a4985293a601ede05d97f64e26"
+        }
+      ]
+    }
+  ]
+}

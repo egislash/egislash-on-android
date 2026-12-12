@@ -1,6 +1,6 @@
 # Egislash ON SDK para Android
 
-Repositorio Maven del SDK del participante de Egislash ON (versión 1.0.1). Es el mismo SDK que
+Repositorio Maven del SDK del participante de Egislash ON (versión 1.0.2). Es el mismo SDK que
 corre en web e iOS: se ve y se mueve igual, y la marca, los colores y los textos salen de la consola.
 
 Este repositorio trae todo lo que la app necesita, incluido el motor de Flutter de la versión exacta:
@@ -34,7 +34,7 @@ Y en el `build.gradle.kts` del módulo de la app (`minSdk` 24 o más):
 
 ```kotlin
 dependencies {
-    implementation("com.egislash:egislash-on-sdk:1.0.1")
+    implementation("com.egislash:egislash-on-sdk:1.0.2")
 }
 ```
 
@@ -59,8 +59,8 @@ Opcionales: `environment = EgislashOn.Environment.SANDBOX` (QA; por omisión `PR
 lugar de `token` puedes pasar `link` con la liga completa (`https://…/?st=…`); el ambiente sale de su
 origen y una liga de otro sitio se rechaza. La app nunca le pasa una URL del API al SDK.
 
-Mientras no haya producción, las versiones publicadas traen solo sandbox: pide `Environment.SANDBOX` o usa la liga
-completa; con producción el SDK responde `failed(sdkError)`.
+Mientras no haya producción, las versiones publicadas traen solo sandbox y el valor por omisión
+(`PRODUCTION`) usa sandbox. Cuando una versión traiga producción, ese mismo código pasa a producción.
 
 ## Permisos
 
@@ -109,8 +109,16 @@ La pública está en este repositorio (`egislash-on-sdk.asc`):
 
 ```bash
 gpg --import egislash-on-sdk.asc
-gpg --verify egislash-on-sdk-1.0.1.aar.asc egislash-on-sdk-1.0.1.aar
+gpg --verify egislash-on-sdk-1.0.2.aar.asc egislash-on-sdk-1.0.2.aar
 ```
+
+## Versiones
+
+| Versión | Estado |
+|---|---|
+| 1.0.2 | Vigente. Sin producción en el SDK, el valor por omisión (`production`) usa sandbox. |
+| 1.0.1 | Funciona; pedir `production` (el valor por omisión) responde `failed(sdkError)` mientras no haya producción. |
+| 1.0.0 | **Retirada: no usar.** La captura de documento abría una página equivocada. |
 
 ## Licencia
 

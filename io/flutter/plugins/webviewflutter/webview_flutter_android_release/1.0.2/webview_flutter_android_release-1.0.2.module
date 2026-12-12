@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.flutter.plugins.webviewflutter",
+    "module": "webview_flutter_android_release",
+    "version": "1.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-59aa584fdf100e6c78c785d8a5b565d1de4b48ab"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "webview_flutter_android_release-1.0.2.aar",
+          "url": "webview_flutter_android_release-1.0.2.aar",
+          "size": 266582,
+          "sha512": "82c65a1858beb45d45ca5637cdd8360766c06cf15ed7efff7abee82a4c9ba3f5668d3f6247b11872327b878d8086e5b2ad4e247217a6b22b58719d48dde79604",
+          "sha256": "7450d31f67a845752583bcf8c4c9ab7dd1d72824f9c3c7b4f3f41ae3c03a5428",
+          "sha1": "2b0890ac5c7a31e71e5a7388bf2b3b9c1741e7f4",
+          "md5": "86015408727610867b4ac5f2c4ca5828"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-59aa584fdf100e6c78c785d8a5b565d1de4b48ab"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.9.1"
+          }
+        },
+        {
+          "group": "androidx.webkit",
+          "module": "webkit",
+          "version": {
+            "requires": "1.15.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "webview_flutter_android_release-1.0.2.aar",
+          "url": "webview_flutter_android_release-1.0.2.aar",
+          "size": 266582,
+          "sha512": "82c65a1858beb45d45ca5637cdd8360766c06cf15ed7efff7abee82a4c9ba3f5668d3f6247b11872327b878d8086e5b2ad4e247217a6b22b58719d48dde79604",
+          "sha256": "7450d31f67a845752583bcf8c4c9ab7dd1d72824f9c3c7b4f3f41ae3c03a5428",
+          "sha1": "2b0890ac5c7a31e71e5a7388bf2b3b9c1741e7f4",
+          "md5": "86015408727610867b4ac5f2c4ca5828"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "webview_flutter_android_release-1.0.2-sources.jar",
+          "url": "webview_flutter_android_release-1.0.2-sources.jar",
+          "size": 61506,
+          "sha512": "e6568ae0bc08aa93f82969eb5163670b978aa0ce9d7afad819121949388a63e6250769aff10c8aa49cb75695eb40e109a95339bf591b3c1670de27e43728cd63",
+          "sha256": "89a1b253e75696a2014ff86d66e8be4957a953a2dffdc90208065efbfe52ab76",
+          "sha1": "d84f5919cb52a89638e6a5bf8e86171f7b40c9e4",
+          "md5": "1afcd4ba8b50bfed2f5ca86d4a89f702"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "webview_flutter_android_release-1.0.2-javadoc.jar",
+          "url": "webview_flutter_android_release-1.0.2-javadoc.jar",
+          "size": 750639,
+          "sha512": "76797784ec165968524f665ebb9ec9636d58fcac3ec88c9f23569987daa2d8d99749cca35ee1945cf33296c21b5a091a9f208e7da9a3ba2ed9c87f59d0b4a4ae",
+          "sha256": "939fa7ff25816fe33e247a92f2faaf3fb5563db66382a106adb0c86a5c83332d",
+          "sha1": "10ecc687bc00e73db7ecdcf2fa30c9711a878bc5",
+          "md5": "6117b67e925febac19b91146c21779d6"
+        }
+      ]
+    }
+  ]
+}
