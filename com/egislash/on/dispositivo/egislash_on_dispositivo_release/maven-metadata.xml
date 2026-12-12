@@ -3,13 +3,14 @@
   <groupId>com.egislash.on.dispositivo</groupId>
   <artifactId>egislash_on_dispositivo_release</artifactId>
   <versioning>
-    <latest>1.0.2</latest>
-    <release>1.0.2</release>
+    <latest>1.0.3</latest>
+    <release>1.0.3</release>
     <versions>
       <version>1.0.0</version>
       <version>1.0.1</version>
       <version>1.0.2</version>
+      <version>1.0.3</version>
     </versions>
-    <lastUpdated>20261212074310</lastUpdated>
+    <lastUpdated>20261212163236</lastUpdated>
   </versioning>
 </metadata>
