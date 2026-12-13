@@ -1,6 +1,6 @@
 # Egislash ON SDK para Android
 
-Repositorio Maven del SDK del participante de Egislash ON (versión 1.0.3). Es el mismo SDK que
+Repositorio Maven del SDK del participante de Egislash ON (versión 1.0.4). Es el mismo SDK que
 corre en web e iOS: se ve y se mueve igual, y la marca, los colores y los textos salen de la consola.
 
 Este repositorio trae todo lo que la app necesita, incluido el motor de Flutter de la versión exacta:
@@ -34,7 +34,7 @@ Y en el `build.gradle.kts` del módulo de la app (`minSdk` 24 o más):
 
 ```kotlin
 dependencies {
-    implementation("com.egislash:egislash-on-sdk:1.0.3")
+    implementation("com.egislash:egislash-on-sdk:1.0.4")
 }
 ```
 
@@ -109,14 +109,15 @@ La pública está en este repositorio (`egislash-on-sdk.asc`):
 
 ```bash
 gpg --import egislash-on-sdk.asc
-gpg --verify egislash-on-sdk-1.0.3.aar.asc egislash-on-sdk-1.0.3.aar
+gpg --verify egislash-on-sdk-1.0.4.aar.asc egislash-on-sdk-1.0.4.aar
 ```
 
 ## Versiones
 
 | Versión | Estado |
 |---|---|
-| 1.0.3 | Vigente. Sin cambios para Android: acompaña a la 1.0.3 de iOS y Flutter (protección de pantalla). |
+| 1.0.3 | Funciona. Sin cambios para Android: acompaña a la 1.0.3 de iOS y Flutter (protección de pantalla). |
+| 1.0.4 | Vigente. La cámara (documento y prueba de vida) toma los colores, la forma y los textos de la marca configurada en la consola, en el idioma de la sesión. |
 | 1.0.2 | Funciona. Sin producción en el SDK, el valor por omisión (`production`) usa sandbox. |
 | 1.0.1 | Funciona; pedir `production` (el valor por omisión) responde `failed(sdkError)` mientras no haya producción. |
 | 1.0.0 | **Retirada: no usar.** La captura de documento abría una página equivocada. |

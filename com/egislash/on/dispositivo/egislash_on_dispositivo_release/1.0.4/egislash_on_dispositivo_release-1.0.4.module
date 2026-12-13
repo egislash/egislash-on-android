@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.egislash.on.dispositivo",
+    "module": "egislash_on_dispositivo_release",
+    "version": "1.0.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-59aa584fdf100e6c78c785d8a5b565d1de4b48ab"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "egislash_on_dispositivo_release-1.0.4.aar",
+          "url": "egislash_on_dispositivo_release-1.0.4.aar",
+          "size": 27290,
+          "sha512": "1306cb8350b513e42e715b43f4011bb8a35cfd6b29651cc00babf5959a93bbbd79632776ddd947774dadd0a0b0fa976e80c4908680a4595923c86b0bd930aa62",
+          "sha256": "b142dda251cf57039e870e9b87fea124df0f7add62be29783a796b88d95399b8",
+          "sha1": "61053f2fb9eee49851ea347aec4ee6f6b4110084",
+          "md5": "77c4b751ef40055ef27dca6e615d2622"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-59aa584fdf100e6c78c785d8a5b565d1de4b48ab"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "egislash_on_dispositivo_release-1.0.4.aar",
+          "url": "egislash_on_dispositivo_release-1.0.4.aar",
+          "size": 27290,
+          "sha512": "1306cb8350b513e42e715b43f4011bb8a35cfd6b29651cc00babf5959a93bbbd79632776ddd947774dadd0a0b0fa976e80c4908680a4595923c86b0bd930aa62",
+          "sha256": "b142dda251cf57039e870e9b87fea124df0f7add62be29783a796b88d95399b8",
+          "sha1": "61053f2fb9eee49851ea347aec4ee6f6b4110084",
+          "md5": "77c4b751ef40055ef27dca6e615d2622"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "egislash_on_dispositivo_release-1.0.4-sources.jar",
+          "url": "egislash_on_dispositivo_release-1.0.4-sources.jar",
+          "size": 6437,
+          "sha512": "dfe3e3cebeffffd55ce359a6c04d3f1c640e6ef29b931ecbedae26884681baa05652deaa4735d5d979bac72bce8cddf1b17c66481cdc595b553e10e6ec695382",
+          "sha256": "df64408c8329bc87751c517ae3bf77f334bec8366a94559e9cdf2c5681b8f942",
+          "sha1": "5de0a0b79613a32ea4afd5b24744615ea6c07217",
+          "md5": "bdf5a5265ff250e60528c07ad5c8a3a1"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "egislash_on_dispositivo_release-1.0.4-javadoc.jar",
+          "url": "egislash_on_dispositivo_release-1.0.4-javadoc.jar",
+          "size": 300615,
+          "sha512": "3c460e7a6481eefe05a9719c3e66c167c7e5f3748186bbf6a8742f9e464f36011229384c97ec40cc435b0ccaec604ac4b4f191a0b224314dd6cd1209d78da1d5",
+          "sha256": "9b16eb63410dc21dcb909b9a9024d4ba593ea559aed79e6952175c51d658e7b7",
+          "sha1": "203dfc84ac256c9fb9ab39a7954134c417859f64",
+          "md5": "be53b12bc5bb5714408facc08b5abeeb"
+        }
+      ]
+    }
+  ]
+}

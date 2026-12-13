@@ -1,0 +1,117 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.egislash",
+    "module": "egislash-on-sdk",
+    "version": "1.0.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.egislash.on.sdk.modulo",
+          "module": "flutter_release",
+          "version": {
+            "requires": "1.0.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "egislash-on-sdk-1.0.4.aar",
+          "url": "egislash-on-sdk-1.0.4.aar",
+          "size": 44760,
+          "sha512": "c32339af9910c99c369f5dd5f4aaa905b5a949c5f58affe218d4830c51eb6060e268fdee404afaa7185941553b1cd362cbe9657a21a0fbea5e1d45d03e47f6fd",
+          "sha256": "d79b34f5067bb9ff3b9854190a0a7e23b9c7ba854accd626d4dfbfb90cbeaddd",
+          "sha1": "2740f23d3dffcfd68f9edbb1a6453cc833912cd9",
+          "md5": "3954135d69374264cdc6d8faed4f8964"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.activity",
+          "module": "activity-ktx",
+          "version": {
+            "requires": "1.10.1"
+          }
+        },
+        {
+          "group": "com.egislash.on.sdk.modulo",
+          "module": "flutter_release",
+          "version": {
+            "requires": "1.0.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "egislash-on-sdk-1.0.4.aar",
+          "url": "egislash-on-sdk-1.0.4.aar",
+          "size": 44760,
+          "sha512": "c32339af9910c99c369f5dd5f4aaa905b5a949c5f58affe218d4830c51eb6060e268fdee404afaa7185941553b1cd362cbe9657a21a0fbea5e1d45d03e47f6fd",
+          "sha256": "d79b34f5067bb9ff3b9854190a0a7e23b9c7ba854accd626d4dfbfb90cbeaddd",
+          "sha1": "2740f23d3dffcfd68f9edbb1a6453cc833912cd9",
+          "md5": "3954135d69374264cdc6d8faed4f8964"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "egislash-on-sdk-1.0.4-sources.jar",
+          "url": "egislash-on-sdk-1.0.4-sources.jar",
+          "size": 7690,
+          "sha512": "91048aa67899b94cec9651717216a61098c9f373601de5b1472852b471f09bf4c65bf082c0bc8921dc850478cbd68a7e5ce1e1ba8383953937ae0f0e57c9d2e2",
+          "sha256": "8519a24efb0f3a19f86048c5a3c98d7dcb7ce761579adb4d4e7c23d9e1da36ff",
+          "sha1": "d1f0337af27942695897a5255fad1fae241ec8ec",
+          "md5": "1b188575b0b181833993f22741f5e255"
+        }
+      ]
+    }
+  ]
+}
